@@ -2,6 +2,15 @@
    TUXXAR — Main JavaScript
    ============================================ */
 
+/* ---- Load hCaptcha dynamically (avoids SRI warning for changing third-party script) ---- */
+(function loadHcaptcha() {
+  const s = document.createElement('script');
+  s.src = 'https://js.hcaptcha.com/1/api.js';
+  s.async = true;
+  s.defer = true;
+  document.head.appendChild(s);
+})();
+
 /* ---- Navbar scroll ---- */
 const navbar = document.getElementById('navbar');
 window.addEventListener('scroll', () => {

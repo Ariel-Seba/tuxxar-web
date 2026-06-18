@@ -12,13 +12,12 @@
   <meta property="og:url" content="https://tuxxar.com.ar" />
   <title>Tuxxar | Consultoría Tecnológica</title>
 
-  <!-- Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="images/solologo.png" />
+  <link rel="apple-touch-icon" href="images/solologo.png" />
 
-  <!-- hCaptcha (privacy-friendly) -->
-  <script src="https://js.hcaptcha.com/1/api.js" async defer></script>
+  <!-- Self-hosted fonts (no external requests) -->
+  <link rel="stylesheet" href="fonts/fonts.css" />
 
   <link rel="stylesheet" href="css/style.css" />
 </head>
@@ -28,7 +27,8 @@
   <nav class="navbar" id="navbar">
     <div class="nav-container">
       <a href="#hero" class="nav-brand">
-        <img src="images/logo.svg" alt="Tuxxar" class="nav-logo" width="120" height="48" />
+        <img src="images/logo-icon.svg" alt="Tuxxar" class="nav-logo-icon" width="40" height="40" />
+        <span class="nav-brand-text">Tuxx<span class="brand-a">a</span>r</span>
       </a>
       <ul class="nav-links" id="navLinks">
         <li><a href="#servicios" class="nav-link">Servicios</a></li>
@@ -405,7 +405,8 @@
 
             <!-- hCaptcha widget -->
             <div class="form-group captcha-group">
-              <div class="h-captcha" data-sitekey="YOUR_HCAPTCHA_SITE_KEY" data-theme="dark"></div>
+              <!-- Test site key: 10000000-ffff-ffff-ffff-000000000001 (reemplazar con key real de hcaptcha.com) -->
+              <div class="h-captcha" data-sitekey="10000000-ffff-ffff-ffff-000000000001" data-theme="dark"></div>
               <span class="field-error" id="error-captcha"></span>
             </div>
 
@@ -434,7 +435,7 @@
     <div class="container">
       <div class="footer-top">
         <div class="footer-brand">
-          <img src="images/logo.svg" alt="Tuxxar" class="footer-logo" width="130" height="52" />
+          <img src="images/logo-full.svg" alt="Tuxxar" class="footer-logo" width="110" height="135" />
           <p class="footer-tagline">Tecnología que impulsa tu negocio.</p>
         </div>
         <div class="footer-links-group">

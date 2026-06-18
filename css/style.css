@@ -189,27 +189,37 @@ input, textarea, select { font-family: inherit; }
 .nav-brand {
   display: flex;
   align-items: center;
+  gap: 10px;
   transition: var(--transition);
 }
 
-.nav-logo {
-  height: 40px;
-  width: auto;
+.nav-logo-icon {
+  width: 36px;
+  height: 36px;
   object-fit: contain;
-  filter: brightness(0) invert(1);
+  flex-shrink: 0;
+}
+
+.nav-brand-text {
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: var(--text-primary);
+  letter-spacing: -0.02em;
   transition: var(--transition);
 }
 
-.nav-brand:hover .nav-logo {
-  filter: brightness(0) saturate(100%) invert(43%) sepia(60%) saturate(500%) hue-rotate(198deg) brightness(115%);
+.brand-a {
+  color: var(--brand);
+}
+
+.nav-brand:hover .nav-brand-text {
+  color: rgba(255, 255, 255, 0.85);
 }
 
 .footer-logo {
-  height: 50px;
-  width: auto;
+  width: 90px;
+  height: auto;
   object-fit: contain;
-  filter: brightness(0) invert(1);
-  opacity: 0.9;
   margin-bottom: 4px;
 }
 
@@ -964,10 +974,10 @@ input, textarea, select { font-family: inherit; }
   align-items: center;
   gap: 12px;
   padding: 16px 20px;
-  background: rgba(34, 197, 94, 0.1);
-  border: 1px solid rgba(34, 197, 94, 0.3);
+  background: #0a2614;
+  border: 1px solid #166534;
   border-radius: var(--radius-sm);
-  color: #86efac;
+  color: #bbf7d0;
   font-size: 0.9rem;
   font-weight: 500;
 }
@@ -976,10 +986,10 @@ input, textarea, select { font-family: inherit; }
 
 .form-error-msg {
   padding: 16px 20px;
-  background: rgba(239, 68, 68, 0.1);
-  border: 1px solid rgba(239, 68, 68, 0.3);
+  background: #2a0f0f;
+  border: 1px solid #991b1b;
   border-radius: var(--radius-sm);
-  color: #fca5a5;
+  color: #fecaca;
   font-size: 0.9rem;
 }
 

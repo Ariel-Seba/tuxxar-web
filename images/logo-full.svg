@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 376 460" role="img" aria-label="Tuxxar">
+  <!-- Icon -->
+  <defs>
+    <mask id="ring2">
+      <circle cx="188" cy="180" r="168" fill="white"/>
+      <circle cx="188" cy="174" r="100" fill="black"/>
+    </mask>
+  </defs>
+  <circle cx="188" cy="180" r="168" fill="#3D5BA5" mask="url(#ring2)"/>
+  <path d="M 276 310 Q 310 332 308 374 Q 332 352 348 345 Q 308 335 290 300 Z" fill="#3D5BA5"/>
+
+  <!-- Wordmark: TuxxAr — white version for dark bg -->
+  <text x="188" y="445" text-anchor="middle"
+        font-family="'Arial Black', 'Helvetica Neue', Arial, sans-serif"
+        font-weight="900" font-size="74" letter-spacing="-2">
+    <tspan fill="#ffffff">Tuxx</tspan><tspan fill="#7A9ED6">a</tspan><tspan fill="#ffffff">r</tspan>
+  </text>
+</svg>

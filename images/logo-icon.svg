@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 376 390" role="img" aria-label="Tuxxar icon">
+  <!-- Speech-bubble Q shape — transparent background -->
+  <defs>
+    <mask id="ring">
+      <circle cx="188" cy="180" r="168" fill="white"/>
+      <circle cx="188" cy="174" r="100" fill="black"/>
+    </mask>
+  </defs>
+  <!-- Outer ring -->
+  <circle cx="188" cy="180" r="168" fill="#3D5BA5" mask="url(#ring)"/>
+  <!-- Tail bottom-right -->
+  <path d="M 276 310 Q 310 332 308 374 Q 332 352 348 345 Q 308 335 290 300 Z" fill="#3D5BA5"/>
+</svg>
