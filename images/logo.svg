@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 460" role="img" aria-label="Tuxxar">
+  <!-- Outer ring body -->
+  <circle cx="192" cy="190" r="178" fill="#3D5BA5"/>
+  <!-- Inner white cutout -->
+  <circle cx="192" cy="190" r="104" fill="#ffffff"/>
+  <!-- Speech-bubble tail bottom-right -->
+  <path d="M 278 330 Q 320 355 308 400 Q 335 368 355 360 Q 315 345 295 310 Z" fill="#3D5BA5"/>
+
+  <!-- Wordmark -->
+  <text x="190" y="430" text-anchor="middle" font-family="'Arial Black', 'Arial', sans-serif" font-weight="900" font-size="72" letter-spacing="-1">
+    <tspan fill="#111111">Tuxx</tspan><tspan fill="#3D5BA5">a</tspan><tspan fill="#111111">r</tspan>
+  </text>
+</svg>

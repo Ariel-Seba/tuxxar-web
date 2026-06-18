@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Tuxxar - Consultoría en Seguridad, Cloud AWS, Microservicios y Servicios Profesionales de Tecnología" />
+  <meta name="keywords" content="seguridad informática, AWS, cloud, microservicios, consultoría IT, Argentina" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="Tuxxar - Tecnología que Impulsa tu Negocio" />
+  <meta property="og:description" content="Consultoría en Seguridad, Cloud AWS, Microservicios y Servicios Profesionales" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://tuxxar.com.ar" />
+  <title>Tuxxar | Consultoría Tecnológica</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+
+  <!-- hCaptcha (privacy-friendly) -->
+  <script src="https://js.hcaptcha.com/1/api.js" async defer></script>
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ============ NAVBAR ============ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-brand">
+        <img src="images/logo.svg" alt="Tuxxar" class="nav-logo" width="120" height="48" />
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#servicios" class="nav-link">Servicios</a></li>
+        <li><a href="#nosotros" class="nav-link">Nosotros</a></li>
+        <li><a href="#tecnologias" class="nav-link">Stack</a></li>
+        <li><a href="#contacto" class="nav-link nav-cta">Contacto</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="hero">
+    <canvas id="particleCanvas"></canvas>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        Disponibles para nuevos proyectos
+      </div>
+      <h1 class="hero-title">
+        Tecnología que<br />
+        <span class="gradient-text">impulsa</span> tu negocio
+      </h1>
+      <p class="hero-subtitle">
+        Consultoría especializada en Seguridad, Cloud AWS, Microservicios<br class="hide-mobile" />
+        y Servicios Profesionales de alto impacto.
+      </p>
+      <div class="hero-actions">
+        <a href="#servicios" class="btn btn-primary">Explorar servicios</a>
+        <a href="#contacto" class="btn btn-ghost">Hablar con un experto</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-number">+50</span>
+          <span class="stat-label">Proyectos entregados</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-number">+10</span>
+          <span class="stat-label">Años de experiencia</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-number">100%</span>
+          <span class="stat-label">Enfoque en seguridad</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ============ SERVICIOS ============ -->
+  <section class="servicios" id="servicios">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">// Nuestros servicios</span>
+        <h2 class="section-title">Soluciones de <span class="gradient-text">alto impacto</span></h2>
+        <p class="section-subtitle">Combinamos experiencia técnica con visión estratégica para transformar los desafíos tecnológicos en ventajas competitivas.</p>
+      </div>
+
+      <div class="services-grid">
+
+        <div class="service-card" data-aos="fade-up" data-index="0">
+          <div class="service-icon-wrap security">
+            <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z" />
+            </svg>
+          </div>
+          <div class="service-number">01</div>
+          <h3 class="service-title">Consultoría en Seguridad</h3>
+          <p class="service-desc">Análisis de vulnerabilidades, pentesting, hardening de infraestructura y cumplimiento normativo. Protegemos tus activos digitales con un enfoque ofensivo y defensivo.</p>
+          <ul class="service-features">
+            <li>Análisis de vulnerabilidades (VAPT)</li>
+            <li>Arquitectura Zero Trust</li>
+            <li>Gestión de identidades (IAM)</li>
+            <li>Cumplimiento SOC 2 / ISO 27001</li>
+          </ul>
+          <a href="#contacto" class="service-link">
+            Consultar <span class="arrow">→</span>
+          </a>
+        </div>
+
+        <div class="service-card featured" data-aos="fade-up" data-index="1">
+          <div class="featured-badge">Popular</div>
+          <div class="service-icon-wrap cloud">
+            <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 15a4.5 4.5 0 004.5 4.5H18a3.75 3.75 0 001.332-7.257 3 3 0 00-3.758-3.848 5.25 5.25 0 00-10.233 2.33A4.502 4.502 0 002.25 15z" />
+            </svg>
+          </div>
+          <div class="service-number">02</div>
+          <h3 class="service-title">Cloud AWS</h3>
+          <p class="service-desc">Diseño, migración y optimización de arquitecturas cloud-native en Amazon Web Services. Maximizamos rendimiento, seguridad y costo-eficiencia.</p>
+          <ul class="service-features">
+            <li>Arquitecturas Well-Architected</li>
+            <li>Migración Cloud (lift & shift / refactor)</li>
+            <li>FinOps y optimización de costos</li>
+            <li>Infraestructura como Código (IaC)</li>
+          </ul>
+          <a href="#contacto" class="service-link">
+            Consultar <span class="arrow">→</span>
+          </a>
+        </div>
+
+        <div class="service-card" data-aos="fade-up" data-index="2">
+          <div class="service-icon-wrap micro">
+            <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 16.875h3.375m0 0h3.375m-3.375 0V13.5m0 3.375v3.375M6 10.5h2.25a2.25 2.25 0 002.25-2.25V6a2.25 2.25 0 00-2.25-2.25H6A2.25 2.25 0 003.75 6v2.25A2.25 2.25 0 006 10.5zm0 9.75h2.25A2.25 2.25 0 0010.5 18v-2.25a2.25 2.25 0 00-2.25-2.25H6a2.25 2.25 0 00-2.25 2.25V18A2.25 2.25 0 006 20.25zm9.75-9.75H18a2.25 2.25 0 002.25-2.25V6A2.25 2.25 0 0018 3.75h-2.25A2.25 2.25 0 0013.5 6v2.25a2.25 2.25 0 002.25 2.25z" />
+            </svg>
+          </div>
+          <div class="service-number">03</div>
+          <h3 class="service-title">Microservicios</h3>
+          <p class="service-desc">Diseño e implementación de arquitecturas distribuidas con Kubernetes, Docker y Service Mesh. Escalabilidad y resiliencia garantizadas.</p>
+          <ul class="service-features">
+            <li>Kubernetes (EKS / self-managed)</li>
+            <li>Service Mesh (Istio / Linkerd)</li>
+            <li>CI/CD pipelines (GitOps)</li>
+            <li>Observabilidad y monitoreo</li>
+          </ul>
+          <a href="#contacto" class="service-link">
+            Consultar <span class="arrow">→</span>
+          </a>
+        </div>
+
+        <div class="service-card" data-aos="fade-up" data-index="3">
+          <div class="service-icon-wrap pro">
+            <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M20.25 14.15v4.25c0 1.094-.787 2.036-1.872 2.18-2.087.277-4.216.42-6.378.42s-4.291-.143-6.378-.42c-1.085-.144-1.872-1.086-1.872-2.18v-4.25m16.5 0a2.18 2.18 0 00.75-1.661V8.706c0-1.081-.768-2.015-1.837-2.175a48.114 48.114 0 00-3.413-.387m4.5 8.006c-.194.165-.42.295-.673.38A23.978 23.978 0 0112 15.75c-2.648 0-5.195-.429-7.577-1.22a2.016 2.016 0 01-.673-.38m0 0A2.18 2.18 0 013 12.489V8.706c0-1.081.768-2.015 1.837-2.175a48.111 48.111 0 013.413-.387m7.5 0V5.25A2.25 2.25 0 0013.5 3h-3a2.25 2.25 0 00-2.25 2.25v.894m7.5 0a48.667 48.667 0 00-7.5 0M12 12.75h.008v.008H12v-.008z" />
+            </svg>
+          </div>
+          <div class="service-number">04</div>
+          <h3 class="service-title">Servicios Profesionales</h3>
+          <p class="service-desc">Acompañamiento estratégico, capacitación técnica y gestión de proyectos tecnológicos. Tu equipo extendido de expertos en tecnología.</p>
+          <ul class="service-features">
+            <li>Staffing y equipos augmentados</li>
+            <li>Roadmap tecnológico</li>
+            <li>Capacitación y workshops</li>
+            <li>Due diligence técnico (M&A)</li>
+          </ul>
+          <a href="#contacto" class="service-link">
+            Consultar <span class="arrow">→</span>
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ NOSOTROS ============ -->
+  <section class="nosotros" id="nosotros">
+    <div class="container">
+      <div class="nosotros-grid">
+        <div class="nosotros-content">
+          <span class="section-tag">// Quiénes somos</span>
+          <h2 class="section-title">Expertos que <span class="gradient-text">hablan tu idioma</span></h2>
+          <p class="nosotros-text">
+            Somos un equipo de ingenieros y arquitectos con más de una década de experiencia en proyectos de alto impacto para empresas de Latinoamérica y el mundo.
+          </p>
+          <p class="nosotros-text">
+            Nuestro enfoque combina rigor técnico con pragmatismo de negocio: no solo diseñamos soluciones elegantes, las implementamos y las hacemos funcionar en producción.
+          </p>
+          <div class="values-grid">
+            <div class="value-item">
+              <div class="value-icon">⚡</div>
+              <div>
+                <h4>Velocidad sin sacrificar calidad</h4>
+                <p>Entregamos rápido porque tenemos experiencia, no porque cortemos esquinas.</p>
+              </div>
+            </div>
+            <div class="value-item">
+              <div class="value-icon">🔐</div>
+              <div>
+                <h4>Security-first by design</h4>
+                <p>La seguridad no es un agregado, es parte del diseño desde el día uno.</p>
+              </div>
+            </div>
+            <div class="value-item">
+              <div class="value-icon">📐</div>
+              <div>
+                <h4>Arquitectura para el futuro</h4>
+                <p>Diseñamos para escalar hoy y en los próximos 5 años.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="nosotros-visual">
+          <div class="terminal-window">
+            <div class="terminal-header">
+              <span class="terminal-dot red"></span>
+              <span class="terminal-dot yellow"></span>
+              <span class="terminal-dot green"></span>
+              <span class="terminal-title">tuxxar@shell:~</span>
+            </div>
+            <div class="terminal-body">
+              <div class="terminal-line"><span class="prompt">$</span> whoami</div>
+              <div class="terminal-line output">Tuxxar Security &amp; Cloud Team</div>
+              <div class="terminal-line"><span class="prompt">$</span> skills --list</div>
+              <div class="terminal-line output">→ AWS Certified Solutions Architect</div>
+              <div class="terminal-line output">→ Kubernetes Administrator (CKA)</div>
+              <div class="terminal-line output">→ Certified Ethical Hacker (CEH)</div>
+              <div class="terminal-line output">→ CISSP / CompTIA Security+</div>
+              <div class="terminal-line"><span class="prompt">$</span> experience --years</div>
+              <div class="terminal-line output">10+ years in production systems</div>
+              <div class="terminal-line"><span class="prompt">$</span> status</div>
+              <div class="terminal-line output typing"><span class="status-ok">●</span> Ready to help your project</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TECNOLOGIAS ============ -->
+  <section class="tecnologias" id="tecnologias">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">// Nuestro stack</span>
+        <h2 class="section-title">Tecnologías en las que <span class="gradient-text">somos expertos</span></h2>
+      </div>
+      <div class="tech-categories">
+
+        <div class="tech-category">
+          <h3 class="tech-cat-title">Seguridad</h3>
+          <div class="tech-tags">
+            <span class="tech-tag">OWASP</span>
+            <span class="tech-tag">Nessus</span>
+            <span class="tech-tag">Burp Suite</span>
+            <span class="tech-tag">SIEM</span>
+            <span class="tech-tag">Zero Trust</span>
+            <span class="tech-tag">WAF</span>
+            <span class="tech-tag">SAST / DAST</span>
+          </div>
+        </div>
+
+        <div class="tech-category">
+          <h3 class="tech-cat-title">Cloud & Infraestructura</h3>
+          <div class="tech-tags">
+            <span class="tech-tag">AWS</span>
+            <span class="tech-tag">Terraform</span>
+            <span class="tech-tag">CloudFormation</span>
+            <span class="tech-tag">Ansible</span>
+            <span class="tech-tag">Linux</span>
+            <span class="tech-tag">VPC / Networking</span>
+            <span class="tech-tag">Route 53</span>
+          </div>
+        </div>
+
+        <div class="tech-category">
+          <h3 class="tech-cat-title">Contenedores & Orquestación</h3>
+          <div class="tech-tags">
+            <span class="tech-tag">Docker</span>
+            <span class="tech-tag">Kubernetes</span>
+            <span class="tech-tag">Helm</span>
+            <span class="tech-tag">ArgoCD</span>
+            <span class="tech-tag">Istio</span>
+            <span class="tech-tag">EKS</span>
+            <span class="tech-tag">Podman</span>
+          </div>
+        </div>
+
+        <div class="tech-category">
+          <h3 class="tech-cat-title">DevOps & Observabilidad</h3>
+          <div class="tech-tags">
+            <span class="tech-tag">GitHub Actions</span>
+            <span class="tech-tag">Jenkins</span>
+            <span class="tech-tag">Prometheus</span>
+            <span class="tech-tag">Grafana</span>
+            <span class="tech-tag">ELK Stack</span>
+            <span class="tech-tag">Datadog</span>
+            <span class="tech-tag">OpenTelemetry</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CTA BAND ============ -->
+  <section class="cta-band">
+    <div class="container">
+      <div class="cta-content">
+        <h2>¿Listo para llevar tu infraestructura al siguiente nivel?</h2>
+        <p>Hablemos de tu proyecto. Sin compromiso, con honestidad técnica.</p>
+        <a href="#contacto" class="btn btn-primary btn-large">Agendar una reunión</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACTO ============ -->
+  <section class="contacto" id="contacto">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">// Contacto</span>
+        <h2 class="section-title">Hablemos de tu <span class="gradient-text">próximo proyecto</span></h2>
+        <p class="section-subtitle">Completá el formulario y te respondemos dentro de las 24 horas hábiles.</p>
+      </div>
+
+      <div class="contacto-grid">
+        <div class="contact-info">
+          <div class="info-item">
+            <div class="info-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75" /></svg>
+            </div>
+            <div>
+              <h4>Email</h4>
+              <p>info@tuxxar.com.ar</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" /><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z" /></svg>
+            </div>
+            <div>
+              <h4>Ubicación</h4>
+              <p>Argentina · Remoto Global</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+            </div>
+            <div>
+              <h4>Horario de atención</h4>
+              <p>Lun–Vie, 9:00–18:00 ART</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form-wrap">
+          <form id="contactForm" class="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="nombre">Nombre completo <span class="required">*</span></label>
+                <input type="text" id="nombre" name="nombre" placeholder="Juan Pérez" required autocomplete="name" />
+                <span class="field-error" id="error-nombre"></span>
+              </div>
+              <div class="form-group">
+                <label for="empresa">Empresa</label>
+                <input type="text" id="empresa" name="empresa" placeholder="Mi Empresa S.A." autocomplete="organization" />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="email">Email <span class="required">*</span></label>
+                <input type="email" id="email" name="email" placeholder="juan@empresa.com" required autocomplete="email" />
+                <span class="field-error" id="error-email"></span>
+              </div>
+              <div class="form-group">
+                <label for="telefono">Teléfono</label>
+                <input type="tel" id="telefono" name="telefono" placeholder="+54 11 XXXX-XXXX" autocomplete="tel" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="servicio">Servicio de interés <span class="required">*</span></label>
+              <select id="servicio" name="servicio" required>
+                <option value="" disabled selected>Seleccioná un servicio</option>
+                <option value="seguridad">Consultoría en Seguridad</option>
+                <option value="cloud">Cloud AWS</option>
+                <option value="microservicios">Microservicios</option>
+                <option value="profesionales">Servicios Profesionales</option>
+                <option value="otro">Otro / Consulta general</option>
+              </select>
+              <span class="field-error" id="error-servicio"></span>
+            </div>
+            <div class="form-group">
+              <label for="mensaje">Mensaje <span class="required">*</span></label>
+              <textarea id="mensaje" name="mensaje" rows="5" placeholder="Contanos brevemente sobre tu proyecto o desafío..." required></textarea>
+              <span class="field-error" id="error-mensaje"></span>
+            </div>
+
+            <!-- hCaptcha widget -->
+            <div class="form-group captcha-group">
+              <div class="h-captcha" data-sitekey="YOUR_HCAPTCHA_SITE_KEY" data-theme="dark"></div>
+              <span class="field-error" id="error-captcha"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-submit" id="submitBtn">
+              <span class="btn-text">Enviar mensaje</span>
+              <span class="btn-loader" style="display:none;">
+                <svg viewBox="0 0 24 24" class="spin"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="3" fill="none" stroke-dasharray="31.4" stroke-dashoffset="10" /></svg>
+              </span>
+            </button>
+
+            <div id="formSuccess" class="form-success" style="display:none;">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+              ¡Mensaje enviado! Te contactamos pronto.
+            </div>
+            <div id="formError" class="form-error-msg" style="display:none;">
+              Hubo un error al enviar. Por favor intentá de nuevo o escribinos directamente a info@tuxxar.com.ar
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <img src="images/logo.svg" alt="Tuxxar" class="footer-logo" width="130" height="52" />
+          <p class="footer-tagline">Tecnología que impulsa tu negocio.</p>
+        </div>
+        <div class="footer-links-group">
+          <h4>Servicios</h4>
+          <ul>
+            <li><a href="#servicios">Consultoría en Seguridad</a></li>
+            <li><a href="#servicios">Cloud AWS</a></li>
+            <li><a href="#servicios">Microservicios</a></li>
+            <li><a href="#servicios">Servicios Profesionales</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-group">
+          <h4>Empresa</h4>
+          <ul>
+            <li><a href="#nosotros">Quiénes somos</a></li>
+            <li><a href="#tecnologias">Nuestro stack</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-group">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="privacidad.html">Política de privacidad</a></li>
+            <li><a href="terminos.html">Términos de uso</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span id="currentYear"></span> Tuxxar. Todos los derechos reservados.</p>
+        <p class="footer-domain">tuxxar.com.ar</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,82 @@
+# ============================================
+# Tuxxar — Apache Security Config
+# ============================================
+
+# ---- Force HTTPS ----
+RewriteEngine On
+RewriteCond %{HTTPS} off
+RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+# ---- www to non-www ----
+RewriteCond %{HTTP_HOST} ^www\.tuxxar\.com\.ar$ [NC]
+RewriteRule ^(.*)$ https://tuxxar.com.ar/$1 [L,R=301]
+
+# ---- Security Headers ----
+<IfModule mod_headers.c>
+  Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains; preload"
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set X-XSS-Protection "1; mode=block"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+  Header always set Content-Security-Policy "default-src 'self'; script-src 'self' 'unsafe-inline' https://js.hcaptcha.com https://fonts.googleapis.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://fonts.gstatic.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; frame-src https://newassets.hcaptcha.com; connect-src 'self' https://hcaptcha.com; form-action 'self';"
+</IfModule>
+
+# ---- Protect sensitive files ----
+<FilesMatch "\.(htaccess|htpasswd|ini|log|sh|bak|sql|env)$">
+  Order Allow,Deny
+  Deny from all
+</FilesMatch>
+
+# ---- Block access to hidden files ----
+RedirectMatch 404 /\.git
+RedirectMatch 404 /\.github
+RedirectMatch 404 /\.env
+
+# ---- Disable directory listing ----
+Options -Indexes
+
+# ---- Block bad bots and scanners ----
+RewriteCond %{HTTP_USER_AGENT} (masscan|zgrab|nikto|sqlmap|nmap|vulnerability|scanner) [NC,OR]
+RewriteCond %{HTTP_USER_AGENT} ^$ [NC]
+RewriteRule .* - [F,L]
+
+# ---- Block common attack patterns ----
+RewriteCond %{QUERY_STRING} (<|%3C).*script.*(>|%3E) [NC,OR]
+RewriteCond %{QUERY_STRING} GLOBALS(=|\[|\%[0-9A-Z]{0,2}) [OR]
+RewriteCond %{QUERY_STRING} _REQUEST(=|\[|\%[0-9A-Z]{0,2})
+RewriteRule .* - [F,L]
+
+# ---- PHP Security (if allowed by host) ----
+<IfModule mod_php.c>
+  php_flag expose_php Off
+  php_flag display_errors Off
+  php_flag log_errors On
+  php_value upload_max_filesize 2M
+  php_value post_max_size 4M
+  php_value max_execution_time 30
+  php_value session.cookie_httponly 1
+  php_value session.cookie_secure 1
+  php_value session.use_strict_mode 1
+</IfModule>
+
+# ---- Compression ----
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css text/javascript application/javascript application/json
+</IfModule>
+
+# ---- Cache static assets ----
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType text/css "access plus 1 year"
+  ExpiresByType application/javascript "access plus 1 year"
+  ExpiresByType image/png "access plus 1 year"
+  ExpiresByType image/svg+xml "access plus 1 year"
+  ExpiresByType text/html "access plus 1 hour"
+</IfModule>
+
+# ---- Disable ETags ----
+FileETag None
+<IfModule mod_headers.c>
+  Header unset ETag
+</IfModule>
